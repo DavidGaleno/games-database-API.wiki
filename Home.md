@@ -33,6 +33,13 @@ Já o FastAPI cria uma <i>pool</i> de requisições: Ele realiza elas de forma s
 
 ### Desvantagens
 
+#### Não suporta o <i>singleton</i>
+
+o FastAPI não permite criar uma instância única de uma variável para acesso ao banco de dados. É necessário criar uma instância para cada requisição;
+
+### Fontes
+<a href="https://dev.to/fuadrafid/fastapi-the-good-the-bad-and-the-ugly-20ob">Dev.To</a>
+
 ## MySQL
 ![logo-mysql-mysql-and-moodle-elearningworld-5](https://github.com/DavidGaleno/games-database-API/assets/92187957/f15755f5-fb75-4fa4-b157-00ffc984a883)
 
@@ -51,13 +58,6 @@ Já o FastAPI cria uma <i>pool</i> de requisições: Ele realiza elas de forma s
 ### Vantagens
 
 ### Desvantagens
-
-#### Não suporta o <i>singleton</i>
-
-o FastAPI não permite criar uma instância única de uma variável para acesso ao banco de dados. É necessário criar uma instância para cada requisição;
-
-#### Fontes
-<a href="https://dev.to/fuadrafid/fastapi-the-good-the-bad-and-the-ugly-20ob">Dev.To</a>
 
 ## Redis
 ![Logo-redis svg](https://github.com/DavidGaleno/games-database-API/assets/92187957/87f93533-d7fe-4f60-b90d-6276a64a898d)
