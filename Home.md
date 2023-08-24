@@ -21,6 +21,12 @@
 
 ### Vantagens
 
+#### Velocidade
+
+Quando comparado com outros frameworks para construção de APIs RESTful, o FastAPI se sobressai na velocidade, como mostra esse gráfico no website TechEmpower
+![image](https://github.com/DavidGaleno/games-database-API/assets/92187957/06466a3a-7816-4aa7-8dd5-ed2a753ebbdb)
+
+
 ### Desvantagens
 
 ## MySQL
