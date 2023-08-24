@@ -29,7 +29,7 @@ Quando comparado com outros frameworks para construção de APIs RESTful, o Fast
 
 #### Assincronismo
 
-Diferente do Flask, que só realiza uma requisição por vez (** síncrono **), ou seja, necessita finalizar uma requisição para iniciar outra, o FastAPI cria uma <i>pool</i> com inúmeras requisições. Assim, ele retorna separadamente as respostas assim que cada uma delas termina (** assíncrono **)
+Diferente do Flask, que só realiza uma requisição por vez ** síncrono**, ou seja, necessita finalizar uma requisição para iniciar outra, o FastAPI cria uma <i>pool</i> com inúmeras requisições. Assim, ele retorna separadamente as respostas assim que cada uma delas termina ** assíncrono **
 
 ## MySQL
 ![logo-mysql-mysql-and-moodle-elearningworld-5](https://github.com/DavidGaleno/games-database-API/assets/92187957/f15755f5-fb75-4fa4-b157-00ffc984a883)
