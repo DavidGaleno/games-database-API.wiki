@@ -3,10 +3,34 @@
 
 # Stacks
 
-## Pyhton
+## Python
+
+### O que é?
+
+### Vantagens
+
+### Desvantagens
 
 ## FastAPI
 
+### O que é?
+
+### Vantagens
+
+### Desvantagens
+
 ## MySQL
 
+### O que é?
+
+### Vantagens
+
+### Desvantagens
+
 ## SQLAlchemy
+
+### O que é?
+
+### Vantagens
+
+### Desvantagens
