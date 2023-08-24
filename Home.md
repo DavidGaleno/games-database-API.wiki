@@ -4,7 +4,7 @@
 # Stacks
 
 ## Python
-![pngwing com](https://github.com/DavidGaleno/games-database-API/assets/92187957/79d2baf3-c6c4-465a-a871-3a17a2cf8842)
+![download](https://github.com/DavidGaleno/games-database-API/assets/92187957/b379cd08-3bf6-42cf-b87e-308e37916244)
 
 
 ### O que é?
