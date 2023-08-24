@@ -16,7 +16,6 @@
 ## FastAPI
 ![fastapi](https://github.com/DavidGaleno/games-database-API/assets/92187957/2e183e62-0fbc-4ff2-a43e-55dfff99ce30)
 
-
 ### O que é?
 
 ### Vantagens
@@ -24,8 +23,7 @@
 #### Velocidade
 
 Quando comparado com outros frameworks para construção de APIs RESTful, o FastAPI se sobressai na velocidade, como mostra esse gráfico no website TechEmpower
-[![image](https://github.com/DavidGaleno/games-database-API/assets/92187957/06466a3a-7816-4aa7-8dd5-ed2a753ebbdb)](https://www.techempower.com/benchmarks/#section=data-r21&f=zhb2t3-zik0zj-zik0zj-zik0zj-zik0zj-zik0zj-zik0zj-ziimf3-zik0zj-zik0zj-zik0zj-zik0zj-zik0zj-35r)
-
+[![comparaçãoFramworks](https://github.com/DavidGaleno/games-database-API/assets/92187957/06466a3a-7816-4aa7-8dd5-ed2a753ebbdb)](https://www.techempower.com/benchmarks/#section=data-r21&f=zhb2t3-zik0zj-zik0zj-zik0zj-zik0zj-zik0zj-zik0zj-ziimf3-zik0zj-zik0zj-zik0zj-zik0zj-zik0zj-35r)
 
 ### Desvantagens
 
