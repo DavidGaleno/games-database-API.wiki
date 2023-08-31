@@ -21,7 +21,7 @@ Python é uma linguagem de programação de alto nível, dinâmica, interpretada
 
 ### Desvantagens
 - Geralmente linguagens interpretadas são mais lentas, o Python também faz parte desse grupo.
-- A camada de de acesso ao Banco de dados do Python ainda é inferior em relação a outras linguagens de programação populares.
+- A camada de acesso ao Banco de dados do Python ainda é inferior em relação a outras linguagens de programação populares.
 ## FastAPI
 ![fastapi](https://github.com/DavidGaleno/games-database-API/assets/92187957/2e183e62-0fbc-4ff2-a43e-55dfff99ce30)
 
