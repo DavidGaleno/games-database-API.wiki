@@ -128,11 +128,12 @@ Complexidade Operacional: Embora o Redis seja poderoso, a configuração e a ope
 ### O que é?
 É um servidor ASGI (Asynchronous Server Gateway Interface) de alto desempenho para aplicações web Python assíncronas. Ele é amplamente utilizado para hospedar e executar aplicativos Python baseados em estruturas assíncronas, como o FastAPI.
 
-###Vantagens
+### Vantagens
 - Alto Desempenho: O UVicorn é projetado para lidar com um grande número de conexões simultâneas de maneira eficiente. Ele utiliza a programação assíncrona para tratar múltiplas solicitações sem bloquear a execução, resultando em um desempenho significativamente melhor em comparação com servidores síncronos.
 
 - Compatibilidade com Frameworks Assíncronos: UVicorn é especialmente adequado para frameworks assíncronos, como o FastAPI, que exploram a natureza assíncrona do Python para oferecer alto desempenho e baixa latência. Ele facilita a hospedagem e a execução dessas aplicações sem comprometer a eficiência.
-###Desvantagens
+
+### Desvantagens
 - Uso Limitado em Aplicações Síncronas: O UVicorn é otimizado para aplicações assíncronas e pode não ser a melhor escolha para projetos baseados em bibliotecas e frameworks síncronos que utilizam a especificação WSGI.
 
 - Complexidade Adicional: A programação assíncrona pode adicionar complexidade ao código e à depuração, especialmente para desenvolvedores que estão acostumados apenas com programação síncrona. Isso pode tornar o desenvolvimento mais desafiador em comparação com abordagens síncronas mais familiares.
