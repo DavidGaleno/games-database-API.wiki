@@ -138,3 +138,14 @@ Complexidade Operacional: Embora o Redis seja poderoso, a configuração e a ope
 - Uso Limitado em Aplicações Síncronas: O UVicorn é otimizado para aplicações assíncronas e pode não ser a melhor escolha para projetos baseados em bibliotecas e frameworks síncronos que utilizam a especificação WSGI.
 
 - Complexidade Adicional: A programação assíncrona pode adicionar complexidade ao código e à depuração, especialmente para desenvolvedores que estão acostumados apenas com programação síncrona. Isso pode tornar o desenvolvimento mais desafiador em comparação com abordagens síncronas mais familiares.
+
+## Insomnia
+![insomnia](https://github.com/DavidGaleno/games-database-API/assets/92187957/87696beb-c3ba-4138-aa49-53945dcbb261)
+
+### Vantagens
+- Ótimo para pequenos projetos, com uma interface simplificada.
+- Possui uma versão básica gratuita
+
+### Desvantagens
+- Para criar uma conta, com o intuito de salvar suas requisições na nuvem, ou adquirir mais funcionalidades, é necessária adquirir uma versão paga. Dessa forma, na versão gratuita você só terá acesso aos dados localmente
+- Em nível empresarial, é menos eficiente que outras ferramentas, como o POSTMAN
