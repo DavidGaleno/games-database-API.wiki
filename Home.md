@@ -123,8 +123,9 @@ Persistência e Durabilidade Opcionais: Por padrão, o Redis não persiste os da
 
 Complexidade Operacional: Embora o Redis seja poderoso, a configuração e a operação de um cluster Redis podem ser complexas. O gerenciamento de nós, replicação e garantia de alta disponibilidade podem exigir conhecimentos avançados de sistemas distribuídos.
 
-## Uvicorn 
-
+## Uvicorn
+![download](https://github.com/DavidGaleno/games-database-API/assets/92187957/db3d9d85-a562-49f7-ad9a-7d856010bdf9)
+ 
 ### O que é?
 É um servidor ASGI (Asynchronous Server Gateway Interface) de alto desempenho para aplicações web Python assíncronas. Ele é amplamente utilizado para hospedar e executar aplicativos Python baseados em estruturas assíncronas, como o FastAPI.
 
