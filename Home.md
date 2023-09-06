@@ -145,6 +145,7 @@ Complexidade Operacional: Embora o Redis seja poderoso, a configuração e a ope
 ### Vantagens
 - Ótimo para pequenos projetos, com uma interface simplificada.
 - Possui uma versão básica gratuita
+- Código aberto
 
 ### Desvantagens
 - Para criar uma conta, com o intuito de salvar suas requisições na nuvem, ou adquirir mais funcionalidades, é necessária adquirir uma versão paga. Dessa forma, na versão gratuita você só terá acesso aos dados localmente
