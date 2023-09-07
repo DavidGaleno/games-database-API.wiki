@@ -104,25 +104,6 @@ O MySQL é um sistema gerenciador de banco de dados relacional de código aberto
 
 - Documentação Extensa: A documentação do SQLAlchemy é extensa, refletindo sua natureza rica em recursos. Embora seja uma vantagem ter muitos recursos disponíveis, a quantidade de documentação pode ser esmagadora para os desenvolvedores, tornando necessário um investimento significativo de tempo para entender completamente todos os aspectos da biblioteca.
 
-## Redis
-![Logo-redis svg](https://github.com/DavidGaleno/games-database-API/assets/92187957/87f93533-d7fe-4f60-b90d-6276a64a898d)
-
-### O que é?
-O Redis é um sistema de armazenamento de dados em memória de código aberto, altamente escalável e de alto desempenho. Ele é classificado como um banco de dados em memória, o que significa que os dados são armazenados na memória principal do servidor, proporcionando acesso rápido e eficiente aos dados.
-
-### Vantagens
-- Alta Velocidade: O Redis armazena os dados em memória, o que permite tempos de acesso extremamente rápidos. Ele é capaz de fornecer latências muito baixas, tornando-o ideal para aplicações que precisam de respostas rápidas, como armazenamento em cache de dados frequentemente acessados.
-
-- Suporte a Dados Complexos: O Redis é mais do que apenas um cache simples. Ele suporta uma variedade de estruturas de dados, como strings, listas, conjuntos, mapas (hashes), hiperloglogs e outros. Isso permite modelar e armazenar dados de formas flexíveis, tornando-o adequado para várias aplicações.
-
-- Recursos Avançados: O Redis oferece recursos avançados, como replicação, clustering e persistência em disco opcional. Isso o torna uma escolha viável para aplicações que precisam de alta disponibilidade, escalabilidade e tolerância a falhas.
-### Desvantagens
-Tamanho Limitado pela Memória: Como o Redis armazena todos os dados na memória principal, o tamanho do conjunto de dados é limitado pela quantidade de memória disponível no servidor. Isso pode se tornar um problema para conjuntos de dados muito grandes.
-
-Persistência e Durabilidade Opcionais: Por padrão, o Redis não persiste os dados no disco, o que significa que os dados armazenados em memória podem ser perdidos em caso de falha de energia ou reinicialização do servidor, a menos que a persistência seja configurada adequadamente.
-
-Complexidade Operacional: Embora o Redis seja poderoso, a configuração e a operação de um cluster Redis podem ser complexas. O gerenciamento de nós, replicação e garantia de alta disponibilidade podem exigir conhecimentos avançados de sistemas distribuídos.
-
 ## Uvicorn
 ![download](https://github.com/DavidGaleno/games-database-API/assets/92187957/db3d9d85-a562-49f7-ad9a-7d856010bdf9)
  
