@@ -129,3 +129,23 @@ O PostgreSQL é um sistema de gerenciamento de banco de dados objeto-relacional 
 ### Desvantagens
 - Para criar uma conta, com o intuito de salvar suas requisições na nuvem, ou adquirir mais funcionalidades, é necessária adquirir uma versão paga. Dessa forma, na versão gratuita você só terá acesso aos dados localmente
 - Em nível empresarial, é menos eficiente que outras ferramentas, como o POSTMAN
+
+##Entidades do projeto
+Entidades são representações de um conjunto de informações sobre determinado conceito do sistema. Toda entidade possui atributos, que são informações que se referenciam a entidade. Cada uma das entidades terão um id e nome.
+
+###Entidade Jogo
+A entidade jogo terá esses atributos: 
+name: str
+    genre: Lista str
+    franchise: str
+    release_date: date
+    developer: Lista str
+    publisher: Lista str
+
+###Entidade Gênero
+
+###Entidade Franquia
+
+###Entidade Desenvolvedora
+
+###Entidade Publicadora
