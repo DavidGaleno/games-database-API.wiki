@@ -63,28 +63,26 @@ o FastAPI não permite criar uma instância única de uma variável para acesso 
 
 
 ### O que é?
-O MySQL é um sistema gerenciador de banco de dados relacional de código aberto usado na maioria das aplicações gratuitas para gerir suas bases de dados. O serviço utiliza a linguagem SQL (Structure Query Language – Linguagem de Consulta Estruturada), que é a linguagem mais popular para inserir, acessar e gerenciar o conteúdo armazenado num banco de dados.
+O PostgreSQL é um sistema de gerenciamento de banco de dados objeto-relacional de uso geral, um dos mais avançados sistemas de banco de dados de código aberto. O PostgreSQL foi projetado para rodar em plataformas semelhantes ao UNIX. No entanto o PostgreSQL também foi projetado para ser portátil, para ser executado em diversas plataformas.
 ### Vantagens
-- Custo: O MySQL é gratuito.
+- Licença de código aberto: O PostgreSQL é distribuído sob a Licença PostgreSQL, que é uma licença de código aberto.
 
-- Escalabilidade: O MySQL é capaz de lidar com grandes quantidades de dados e oferece suporte para replicação de dados e balanceamento de carga.
+- Multiplataforma: PostgreSQL está disponível em praticamente qualquer variante do Unix e Windows
 
-- Segurança: O MySQL é conhecido por sua segurança, e é frequentemente usado para armazenar informações confidenciais. Ele oferece recursos de autenticação, autorização e criptografia de dados que ajudam a manter os dados seguros.
+- Desempenho sólido: O PostgreSQL é conhecido por seu desempenho sólido e capacidade de lidar com cargas de trabalho pesadas.
 
-- Suporte à comunidade: O MySQL é uma tecnologia de código aberto e tem uma comunidade de usuários ativa e engajada que oferece suporte, ferramentas e recursos úteis para outros usuários. 
+- Suporte à comunidade: O PostgreSQL é uma tecnologia de código aberto e tem uma comunidade de usuários ativa e engajada que oferece suporte, ferramentas e recursos úteis para outros usuários. 
 
-- Fácil integração: O MySQL é compatível com muitas linguagens de programação e pode ser facilmente integrado com outras tecnologias.
+- Extensibilidade: O PostgreSQL oferece suporte a extensões, o que permite que os desenvolvedores criem seus próprios tipos de dados, funções, operadores e agregados personalizados. Isso é útil para personalizar o banco de dados para atender a requisitos específicos.
 
 ### Desvantagens
-- Complexidade: O MySQL pode ser complexo de configurar e manter, especialmente para usuários iniciantes. 
+- Complexidade: O PostgreSQL embora a extensibilidade seja uma vantagem, ela também pode tornar o PostgreSQL mais complexo de administrar. 
 
-- Suporte comercial: Embora a comunidade de usuários do MySQL seja grande e ativa, o suporte comercial pode ser limitado. 
+- Recursos de Replicação: Embora o PostgreSQL ofereça recursos de replicação, eles podem ser menos simples de configurar e usar em comparação com alguns outros sistemas de banco de dados, como o MySQL.
 
-- Disponibilidade: Como com qualquer tecnologia, o MySQL não é infalível e pode experimentar problemas de disponibilidade.
+- Disponibilidade: Como qualquer tecnologia, o PostgreSQL não é infalível e pode experimentar problemas de disponibilidade.
 
-- Desempenho: O desempenho do MySQL pode ser afetado por muitos fatores, incluindo o tamanho do banco de dados, a complexidade das consultas e a capacidade do hardware subjacente. Isso pode exigir ajustes e otimizações para obter o melhor desempenho possível.
-
-- Limitações: O MySQL pode ter algumas limitações em relação a outras tecnologias de banco de dados, incluindo suporte para tipos de dados específicos e funcionalidades avançadas de análise de dados.
+- Requisitos de Recursos: Para aproveitar ao máximo os recursos do PostgreSQL, você pode precisar de hardware mais poderoso em comparação com sistemas de banco de dados menos avançados, o que pode resultar em custos mais altos.
 
 ## SQLAlchemy
 ![download](https://github.com/DavidGaleno/games-database-API/assets/92187957/accb0758-e7aa-42dc-967f-0bacc0479659)
