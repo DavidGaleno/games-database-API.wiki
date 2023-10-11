@@ -134,18 +134,81 @@ O PostgreSQL é um sistema de gerenciamento de banco de dados objeto-relacional 
 Entidades são representações de um conjunto de informações sobre determinado conceito do sistema. Toda entidade possui atributos, que são informações que se referenciam a entidade. Cada uma das entidades terão um id e nome.
 
 ### Entidade Jogo
-A entidade jogo terá esses atributos: 
+
+A entidade Jogo representa os jogos da aplicação terá esses atributos: 
+
 name: str
-    genre: Lista str
-    franchise: str
-    release_date: date
-    developer: Lista str
-    publisher: Lista str
+genre: Lista str
+franchise: str
+release_date: date
+developer: Lista str
+publisher: Lista str
+
+### Entidade Jogo Acionista
+
+A entidade Jogo Acionista representa os jogos com informações específicas para acionistas
+
+custoProducao: Double
+custoMarketing: Double
+totalCopiasVendidas: Double
+totalCopiasFisicasVendidas: Double
+totalCopiasDigitaisVendidas: Double
+avaliacaoMedia: Double
+
+### Entidade Jogo Programador
+
+A entidade Jogo Programador representa os jogos com informações específicas para programadores
+
+linguagemProgramacao: str
+engine: str
+antiCheatSoftware: str
+modelingSoftware: str
+requisitosMinimos: List[str]
+requisitosMaximos: List[str]
+
+### Entidade Jogo Fã
+
+A entidade Jogo Fã representa os jogos com informações específicas para fãs
+
+trailer: str
+premiosTheGameAwards: List[str]
+linksCompras: List[str]
+expansoes: List[str]
+dcls: List[str]
+atores: List[str]
+roteiristas: List[str]
+desenvolvedores: List[str]
 
 ### Entidade Gênero
 
+A entidade gênero representará os gêneros de jogos, como Ação e Aventura, Horror, entre outros
+
+Ela terá os atributos:
+
+name: str
+
 ### Entidade Franquia
+
+A entidade franquia representará as franquias de jogos, como Resident Evil, Silent Hill, entre outros
+
+Ela terá os atributos:
+
+name: str
+
 
 ### Entidade Desenvolvedora
 
+A entidade Desenvolverora representará as desenvolvedoras de jogos, como From Software, Blizzard, entre outros
+
+Ela terá os atributos:
+
+name: str
+
+
 ### Entidade Publicadora
+
+A entidade Publicadora representará as publicadoras de jogos, como Activision, Bandai Namco, entre outros
+
+Ela terá os atributos:
+
+name: str
