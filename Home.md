@@ -133,6 +133,9 @@ O PostgreSQL é um sistema de gerenciamento de banco de dados objeto-relacional 
 ## Entidades do projeto
 Entidades são representações de um conjunto de informações sobre determinado conceito do sistema. Toda entidade possui atributos, que são informações que se referenciam a entidade. Cada uma das entidades terão um id e nome.
 
+![Entidades drawio](https://github.com/DavidGaleno/games-database-API/assets/92187957/38b713c7-47ae-4ce1-be6b-843315d08a22)
+
+
 ### Entidade Jogo
 
 A entidade Jogo representa os jogos da aplicação terá esses atributos: 
@@ -143,6 +146,8 @@ franchise: str <br>
 release_date: date <br>
 developer: Lista str <br>
 publisher: Lista str <br>
+requisitosMinimos: List[str] <br>
+requisitosRecomendados: List[str] <br>
 
 ### Entidade Jogo Acionista
 
@@ -151,8 +156,6 @@ A entidade Jogo Acionista representa os jogos com informações específicas par
 custoProducao: Double <br>
 custoMarketing: Double <br>
 totalCopiasVendidas: Double <br>
-totalCopiasFisicasVendidas: Double <br>
-totalCopiasDigitaisVendidas: Double <br>
 avaliacaoMedia: Double <br>
 
 ### Entidade Jogo Programador
@@ -161,10 +164,8 @@ A entidade Jogo Programador representa os jogos com informações específicas p
 
 linguagemProgramacao: str <br>
 engine: str <br>
-antiCheatSoftware: str <br>
-modelingSoftware: str <br>
-requisitosMinimos: List[str] <br>
-requisitosMaximos: List[str] <br>
+softwareMods: List[str] <br>
+
 
 ### Entidade Jogo Fã
 
