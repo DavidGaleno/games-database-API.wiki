@@ -58,8 +58,8 @@ o FastAPI não permite criar uma instância única de uma variável para acesso 
 ### Fontes
 <a href="https://dev.to/fuadrafid/fastapi-the-good-the-bad-and-the-ugly-20ob">Dev.To - FastAPI - The Good, the bad and the ugly.</a>
 
-## MySQL
-![logo-mysql-mysql-and-moodle-elearningworld-5](https://github.com/DavidGaleno/games-database-API/assets/92187957/f15755f5-fb75-4fa4-b157-00ffc984a883)
+## PostgreSQL
+![postgreSQL](https://github.com/DavidGaleno/games-database-API/assets/92187957/93eeec38-b251-42a6-8ffa-bbcf7a33e3b0)
 
 
 ### O que é?
