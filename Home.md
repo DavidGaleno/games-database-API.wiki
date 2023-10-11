@@ -137,55 +137,55 @@ Entidades são representações de um conjunto de informações sobre determinad
 
 A entidade Jogo representa os jogos da aplicação terá esses atributos: 
 
-name: str
-genre: Lista str
-franchise: str
-release_date: date
-developer: Lista str
-publisher: Lista str
+name: str <br>
+genre: Lista str <br>
+franchise: str <br>
+release_date: date <br>
+developer: Lista str <br>
+publisher: Lista str <br>
 
 ### Entidade Jogo Acionista
 
-A entidade Jogo Acionista representa os jogos com informações específicas para acionistas
+A entidade Jogo Acionista representa os jogos com informações específicas para acionistas:
 
-custoProducao: Double
-custoMarketing: Double
-totalCopiasVendidas: Double
-totalCopiasFisicasVendidas: Double
-totalCopiasDigitaisVendidas: Double
-avaliacaoMedia: Double
+custoProducao: Double <br>
+custoMarketing: Double <br>
+totalCopiasVendidas: Double <br>
+totalCopiasFisicasVendidas: Double <br>
+totalCopiasDigitaisVendidas: Double <br>
+avaliacaoMedia: Double <br>
 
 ### Entidade Jogo Programador
 
-A entidade Jogo Programador representa os jogos com informações específicas para programadores
+A entidade Jogo Programador representa os jogos com informações específicas para programadores:
 
-linguagemProgramacao: str
-engine: str
-antiCheatSoftware: str
-modelingSoftware: str
-requisitosMinimos: List[str]
-requisitosMaximos: List[str]
+linguagemProgramacao: str <br>
+engine: str <br>
+antiCheatSoftware: str <br>
+modelingSoftware: str <br>
+requisitosMinimos: List[str] <br>
+requisitosMaximos: List[str] <br>
 
 ### Entidade Jogo Fã
 
-A entidade Jogo Fã representa os jogos com informações específicas para fãs
+A entidade Jogo Fã representa os jogos com informações específicas para fãs:
 
-trailer: str
-premiosTheGameAwards: List[str]
-linksCompras: List[str]
-expansoes: List[str]
-dcls: List[str]
-atores: List[str]
-roteiristas: List[str]
-desenvolvedores: List[str]
+trailer: str <br>
+premiosTheGameAwards: List[str] <br>
+linksCompras: List[str] <br>
+expansoes: List[str] <br>
+dcls: List[str] <br>
+atores: List[str] <br>
+roteiristas: List[str] <br>
+desenvolvedores: List[str] <br>
 
 ### Entidade Gênero
 
-A entidade gênero representará os gêneros de jogos, como Ação e Aventura, Horror, entre outros
+A entidade gênero representará os gêneros de jogos, como Ação e Aventura, Horror, entre outros:
 
 Ela terá os atributos:
 
-name: str
+name: str <br>
 
 ### Entidade Franquia
 
@@ -193,7 +193,7 @@ A entidade franquia representará as franquias de jogos, como Resident Evil, Sil
 
 Ela terá os atributos:
 
-name: str
+name: str <br>
 
 
 ### Entidade Desenvolvedora
@@ -202,7 +202,7 @@ A entidade Desenvolverora representará as desenvolvedoras de jogos, como From S
 
 Ela terá os atributos:
 
-name: str
+name: str <br>
 
 
 ### Entidade Publicadora
@@ -211,4 +211,4 @@ A entidade Publicadora representará as publicadoras de jogos, como Activision, 
 
 Ela terá os atributos:
 
-name: str
+name: str <br>
