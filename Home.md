@@ -22,41 +22,25 @@ Python é uma linguagem de programação de alto nível, dinâmica, interpretada
 ### Desvantagens
 - Geralmente linguagens interpretadas são mais lentas, o Python também faz parte desse grupo.
 - A camada de acesso ao Banco de dados do Python ainda é inferior em relação a outras linguagens de programação populares.
-## FastAPI
-![fastapi](https://github.com/DavidGaleno/games-database-API/assets/92187957/2e183e62-0fbc-4ff2-a43e-55dfff99ce30)
+## Django
+![django](https://github.com/DavidGaleno/games-database-API/assets/92187957/e64b0a67-de3d-4a61-9d9c-3223792777b3)
 
 ### O que é?
-FastAPI é um framework Python focado no desenvolvimento de API'S, tem como principais características ser moderno, rápido e simples. Apesar de ser novo, esse framework não é inferior aos outros frameworks que já estão há mais tempo no mercado, como o Django ou Flask.
+Django é um framework Python para desenvolvimento de API'S ou MVC
 
 ### Vantagens
-Dentre as vantagens do FastAPI, podemos destacar:
-- Rapidez: alta performance, equivalente ao NodeJS e Go.
-
-- Intuitivo: auto-complete em todos os lugares, isso quer dizer menos tempo gasto debugando.
-
-- Fácil: projetado para ser fácil de aprender e usar. Menos tempo lendo documentação.
-
-- Baseado em padrões: baseado em (e totalmente compatível com) os padrões abertos para APIs.  
-
-#### Velocidade
-
-Quando comparado com outros frameworks para construção de APIs RESTful, o FastAPI se sobressai na velocidade, como mostra esse gráfico no website TechEmpower
-[![comparaçãoFramworks](https://github.com/DavidGaleno/games-database-API/assets/92187957/06466a3a-7816-4aa7-8dd5-ed2a753ebbdb)](https://www.techempower.com/benchmarks/#section=data-r21&f=zhb2t3-zik0zj-zik0zj-zik0zj-zik0zj-zik0zj-zik0zj-ziimf3-zik0zj-zik0zj-zik0zj-zik0zj-zik0zj-35r)
-<sub>Clique na imagem para acessar a pesquisa</sub>
-
-#### Assincronismo
-
-O Flask funciona de forma síncrona: Ele cria uma fila de requisições, onde necessita finalizar uma para iniciar a outra
-Já o FastAPI cria uma <i>pool</i> de requisições: Ele realiza elas de forma simultânea, retornando cada uma separadamente assim que finalizadas
+- Produtividade Rápida: Django fornece um conjunto abrangente de componentes e bibliotecas prontos para uso, além de possuir um ORM próprio, diferente de frameworks como FastAPI, que depende de outras ferramentas externas como SQLAlchemy ou SQLModel
+- Documentação Completa: Django tem uma documentação muito abrangente e bem escrita, o que facilita para os desenvolvedores aprenderem e usarem o framework.
+- Comunidade Ativa: Django tem uma grande comunidade de desenvolvedores, o que significa que há muitos recursos disponíveis, como pacotes, plugins e suporte da comunidade.
 
 ### Desvantagens
 
-#### Não suporta o <i>singleton</i>
+- Curva de Aprendizado: Para iniciantes, a curva de aprendizado pode ser íngreme, especialmente se você não está familiarizado com os conceitos de desenvolvimento web ou programação Python.
 
-o FastAPI não permite criar uma instância única de uma variável para acesso ao banco de dados. É necessário criar uma instância para cada requisição;
+- Tamanho do Código: Devido às várias camadas e funcionalidades, os projetos Django podem se tornar grandes, o que pode ser desafiador de gerenciar em aplicativos de grande escala.
 
-### Fontes
-<a href="https://dev.to/fuadrafid/fastapi-the-good-the-bad-and-the-ugly-20ob">Dev.To - FastAPI - The Good, the bad and the ugly.</a>
+- Flexibilidade Limitada: O Django possui maneiras específicas de fazer as coisas, e pode ser menos flexível em comparação com outros frameworks que permitem mais liberdade de escolha.
+
 
 ## PostgreSQL
 ![postgreSQL](https://github.com/DavidGaleno/games-database-API/assets/92187957/93eeec38-b251-42a6-8ffa-bbcf7a33e3b0)
@@ -83,40 +67,6 @@ O PostgreSQL é um sistema de gerenciamento de banco de dados objeto-relacional 
 - Disponibilidade: Como qualquer tecnologia, o PostgreSQL não é infalível e pode experimentar problemas de disponibilidade.
 
 - Requisitos de Recursos: Para aproveitar ao máximo os recursos do PostgreSQL, você pode precisar de hardware mais poderoso em comparação com sistemas de banco de dados menos avançados, o que pode resultar em custos mais altos.
-
-## SQLAlchemy
-![download](https://github.com/DavidGaleno/games-database-API/assets/92187957/accb0758-e7aa-42dc-967f-0bacc0479659)
-
-### O que é?
-É uma biblioteca de mapeamento objeto-relacional SQL em código aberto desenvolvido para a linguagem de programação Python e disponibilizado sobre a licença MIT.
-### Vantagens
-- Abstração de Banco de Dados: O SQLAlchemy fornece uma camada de abstração sobre diferentes sistemas de gerenciamento de bancos de dados. Isso permite que escrever o código independente do banco de dados subjacente, tornando a mudança de banco de dados mais fácil no futuro.
-
-- Mapeamento Objeto-Relacional (ORM): O SQLAlchemy oferece recursos de mapeamento objeto-relacional que permitem representar tabelas de banco de dados como classes Python. Isso facilita a manipulação de dados como objetos, tornando o código mais legível e mais próximo do paradigma orientado a objetos.
-
-- Controle e Segurança: O SQLAlchemy ajuda a evitar injeções de SQL, pois oferece métodos para construir consultas de maneira segura, impedindo que os dados do usuário sejam interpretados como código SQL malicioso. Isso aumenta a segurança das suas consultas e protege contra vulnerabilidades.
-### Desvantagens
-- Complexidade Inicial: Para iniciantes, o SQLAlchemy pode ser um pouco complexo, especialmente ao lidar com recursos avançados, como consultas complexas ou mapeamentos personalizados. A curva de aprendizado inicial pode ser íngreme, mas os recursos fornecidos são poderosos.
-
-- Desempenho: Embora o SQLAlchemy ofereça uma camada de abstração útil, essa abstração pode levar a algum overhead de desempenho em comparação com o uso direto de SQL. Consultas mais complexas podem ser menos eficientes em termos de desempenho quando comparadas a consultas SQL otimizadas manualmente.
-
-- Documentação Extensa: A documentação do SQLAlchemy é extensa, refletindo sua natureza rica em recursos. Embora seja uma vantagem ter muitos recursos disponíveis, a quantidade de documentação pode ser esmagadora para os desenvolvedores, tornando necessário um investimento significativo de tempo para entender completamente todos os aspectos da biblioteca.
-
-## Uvicorn
-![download](https://github.com/DavidGaleno/games-database-API/assets/92187957/db3d9d85-a562-49f7-ad9a-7d856010bdf9)
- 
-### O que é?
-É um servidor ASGI (Asynchronous Server Gateway Interface) de alto desempenho para aplicações web Python assíncronas. Ele é amplamente utilizado para hospedar e executar aplicativos Python baseados em estruturas assíncronas, como o FastAPI.
-
-### Vantagens
-- Alto Desempenho: O UVicorn é projetado para lidar com um grande número de conexões simultâneas de maneira eficiente. Ele utiliza a programação assíncrona para tratar múltiplas solicitações sem bloquear a execução, resultando em um desempenho significativamente melhor em comparação com servidores síncronos.
-
-- Compatibilidade com Frameworks Assíncronos: UVicorn é especialmente adequado para frameworks assíncronos, como o FastAPI, que exploram a natureza assíncrona do Python para oferecer alto desempenho e baixa latência. Ele facilita a hospedagem e a execução dessas aplicações sem comprometer a eficiência.
-
-### Desvantagens
-- Uso Limitado em Aplicações Síncronas: O UVicorn é otimizado para aplicações assíncronas e pode não ser a melhor escolha para projetos baseados em bibliotecas e frameworks síncronos que utilizam a especificação WSGI.
-
-- Complexidade Adicional: A programação assíncrona pode adicionar complexidade ao código e à depuração, especialmente para desenvolvedores que estão acostumados apenas com programação síncrona. Isso pode tornar o desenvolvimento mais desafiador em comparação com abordagens síncronas mais familiares.
 
 ## Insomnia
 ![insomnia](https://github.com/DavidGaleno/games-database-API/assets/92187957/87696beb-c3ba-4138-aa49-53945dcbb261)
