@@ -131,6 +131,6 @@ O PostgreSQL é um sistema de gerenciamento de banco de dados objeto-relacional 
 - Em nível empresarial, é menos eficiente que outras ferramentas, como o POSTMAN
 
 ## Entidades do projeto
-Entidades são representações de um conjunto de informações sobre determinado conceito do sistema. Toda entidade possui atributos, que são informações que se referenciam a entidade. Cada uma das entidades terão um id e nome.
+Entidades são representações de um conjunto de informações sobre determinado conceito do sistema. Toda entidade possui atributos, que são informações que se referenciam a entidade.
 
-![Entidades drawio](https://github.com/DavidGaleno/games-database-API/assets/92187957/38b713c7-47ae-4ce1-be6b-843315d08a22)
+![classes drawio](https://github.com/DavidGaleno/games-database-API/assets/92187957/ebf8201d-2070-497c-ae4f-6ef85547cf2b)
