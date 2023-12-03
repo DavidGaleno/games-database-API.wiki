@@ -41,6 +41,64 @@ Django é um framework Python para desenvolvimento de API'S ou MVC
 
 - Flexibilidade Limitada: O Django possui maneiras específicas de fazer as coisas, e pode ser menos flexível em comparação com outros frameworks que permitem mais liberdade de escolha.
 
+## HTML, CSS e Javascript
+![html-css-javascript](https://github.com/DavidGaleno/games-database-API/assets/92187957/44a89b93-6edf-46fe-a725-6c39abb76015)
+
+### O que é?
+- HTML (Hypertext Markup Language), CSS (Cascading Style Sheets) e JavaScript são as principais tecnologias da web usadas para criar páginas da web dinâmicas e interativas.
+
+  - HTML: É uma linguagem de marcação usada para estruturar o conteúdo de uma página web. Define a estrutura básica do documento, como títulos, parágrafos, listas, links, imagens, etc.
+
+  - CSS: É uma linguagem de estilo usada para estilizar o layout e a apresentação de elementos HTML em uma página. Permite controlar coisas como cores, fontes, espaçamento, posicionamento e animações.
+
+  - JavaScript: É uma linguagem de programação de alto nível que adiciona interatividade e dinamismo às páginas web. Permite manipular o conteúdo da página, responder a eventos do usuário, fazer requisições assíncronas, entre outras funcionalidades.
+
+### Vantagens
+- HTML:
+
+  * Estruturação clara do conteúdo.
+  * Suporte a diversos tipos de mídia (texto, imagens, vídeos, etc.).
+- CSS:
+
+  * Separação de preocupações (estilo separado do conteúdo).
+  * Reutilização de estilos em várias páginas.
+- JavaScript:
+
+  * Adiciona interatividade e dinamismo.
+  * Suporte à programação assíncrona, facilitando operações sem bloqueio.
+
+### Desvantagens
+- HTML:
+  - Limitado na criação de layouts complexos sem o auxílio de CSS e JavaScript.
+- CSS:
+  - Pode ser difícil de manter em projetos grandes.
+  - Algumas propriedades podem ter comportamento inconsistente em diferentes navegadores.
+- JavaScript:
+  - A execução no lado do cliente pode tornar a aplicação mais lenta em dispositivos mais fracos.
+  - Como linguagem interpretada, pode apresentar desafios de segurança.
+
+## Jest
+![opengraph](https://github.com/DavidGaleno/games-database-API/assets/92187957/5de085cb-f1e5-43dd-8f6f-d59e04fb4041)
+
+### O que é?
+
+Jest é um framework de teste de JavaScript mantido pelo Facebook. Ele é projetado para testar códigos JavaScript, especialmente aplicações criadas com React, mas também é aplicável a projetos Node.js e outros. Jest é conhecido por sua configuração zero e é amplamente utilizado na comunidade de desenvolvedores para garantir a qualidade do código.
+
+### Vantagens
+- Configuração Zero: Jest oferece uma configuração padrão sensata para testes, permitindo que os desenvolvedores comecem a escrever testes imediatamente sem a necessidade de configurações extensas.
+
+- Integração com React: Jest é frequentemente usado em conjunto com o React, proporcionando funcionalidades específicas para testar componentes React, como snapshots e renderização de componentes.
+
+- Rápido e Confiável: Jest é otimizado para ser rápido, executando testes em paralelo para melhorar a eficiência. Além disso, ele inclui um mecanismo de mocking que facilita a simulação de dependências.
+
+- Ampla Adoção pela Comunidade: Jest é amplamente adotado na comunidade de desenvolvedores JavaScript, resultando em uma abundância de recursos, tutoriais e suporte disponíveis.
+
+### Desvantagens
+- Curva de Aprendizado: Para usuários novos, a curva de aprendizado inicial pode ser íngreme, especialmente para aqueles que não estão familiarizados com conceitos de teste.
+
+- Configurações Personalizadas: Embora a configuração padrão seja eficaz, personalizar Jest para atender a requisitos específicos pode ser desafiador, exigindo compreensão detalhada da documentação.
+
+- Requisitos de Recursos: Projetos grandes com muitos testes podem exigir recursos significativos para execução rápida, o que pode ser uma consideração em alguns ambientes de desenvolvimento.
 
 ## PostgreSQL
 ![postgreSQL](https://github.com/DavidGaleno/games-database-API/assets/92187957/93eeec38-b251-42a6-8ffa-bbcf7a33e3b0)
